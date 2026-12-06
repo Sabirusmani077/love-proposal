@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Proposal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Great+Vibes&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated background layers -->
+    <div class="floating-hearts" aria-hidden="true"></div>
+    <div class="romantic-particles" aria-hidden="true"></div>
+
+    <main class="page">
+        <section class="proposal-card" id="proposalCard">
+            <!-- Cute animated bear illustration inspired by the shared reference -->
+            <div class="hero-illustration" aria-hidden="true">
+                <div class="bear-scene">
+                    <div class="bear-glow"></div>
+                    <div class="bear-spark bear-spark--one"></div>
+                    <div class="bear-spark bear-spark--two"></div>
+                    <div class="bear-spark bear-spark--three"></div>
+
+                    <div class="story-couple scene-intro" id="teddyFigure">
+                        <div class="character character--boy">
+                            <svg class="character__art character__art--boy" viewBox="0 0 180 260" aria-hidden="true">
+                                <g class="art-shadow">
+                                    <ellipse cx="90" cy="232" rx="38" ry="9" fill="rgba(80,40,50,0.12)"/>
+                                </g>
+                                <g class="art-arm art-arm--left">
+                                    <path d="M63 136c-10 10-14 24-12 38" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-body">
+                                    <path d="M67 132h40c16 0 28 12 28 28v38H39v-38c0-16 12-28 28-28z" fill="#ffffff"/>
+                                    <path d="M78 131h18v66H78z" fill="#dbe9fb"/>
+                                    <path d="M66 157h14v41H66z" fill="#dbe9fb"/>
+                                    <path d="M102 157h14v41h-14z" fill="#dbe9fb"/>
+                                </g>
+                                <g class="art-arm art-arm--right">
+                                    <path d="M120 140c16 3 30 13 39 24" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                    <path d="M150 161l11-4" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M148 167l10 3" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-leg">
+                                    <path d="M72 198h18v42c0 8-6 15-14 15h-4c-6 0-10-6-8-12z" fill="#cfe0f4"/>
+                                    <path d="M92 198h18l8 42c1 8-5 15-13 15h-4c-8 0-14-7-14-15z" fill="#cfe0f4"/>
+                                    <path d="M59 248h29c5 0 10 4 10 9H64c-7 0-9-4-5-9z" fill="#3e322b"/>
+                                    <path d="M94 248h30c5 0 10 4 10 9H99c-7 0-9-4-5-9z" fill="#3e322b"/>
+                                </g>
+                                <g class="art-head">
+                                    <path class="art-hair" d="M44 84c3-26 24-46 50-46 23 0 45 12 53 31 4 10 4 22-1 33-3-9-10-18-19-24-2 12-8 21-18 28-11-9-24-15-41-15-6 7-14 12-24 13 0-7-1-14 0-20z" fill="#ae6b24"/>
+                                    <path d="M62 55c8-14 22-21 38-21 18 0 35 9 44 22" fill="none" stroke="#c8873f" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+                                    <path class="art-face" d="M56 86c5-22 23-36 44-36 25 0 45 19 45 43 0 25-21 45-46 45-25 0-45-18-45-41 0-4 1-7 2-11z" fill="#ffe9dc"/>
+                                    <path class="art-eye art-eye--left" d="M76 92c5 6 12 6 17 0" fill="none" stroke="#3a3336" stroke-width="3.4" stroke-linecap="round"/>
+                                    <ellipse class="art-eye art-eye--right" cx="114" cy="95" rx="5.8" ry="7.6" fill="#26796b"/>
+                                    <ellipse cx="113" cy="92.5" rx="2.1" ry="2.4" fill="#ffffff"/>
+                                    <ellipse class="art-blush art-blush--left" cx="73" cy="110" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <ellipse class="art-blush art-blush--right" cx="118" cy="111" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <path class="art-mouth" d="M91 114c4 4 11 4 15 0" fill="none" stroke="#7d5862" stroke-width="2.6" stroke-linecap="round"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="proposal-bouquet">
+                            <svg class="proposal-bouquet__art" viewBox="0 0 200 220" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="wrapBack" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#fdf1df"/>
+                                        <stop offset="100%" stop-color="#e5c7a7"/>
+                                    </linearGradient>
+                                    <linearGradient id="wrapFront" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#fff8eb"/>
+                                        <stop offset="100%" stop-color="#edd4b6"/>
+                                    </linearGradient>
+                                    <radialGradient id="roseRed" cx="45%" cy="40%">
+                                        <stop offset="0%" stop-color="#ff8d9d"/>
+                                        <stop offset="25%" stop-color="#d41b4d"/>
+                                        <stop offset="65%" stop-color="#980f35"/>
+                                        <stop offset="100%" stop-color="#6d0825"/>
+                                    </radialGradient>
+                                </defs>
+                                <ellipse cx="100" cy="68" rx="66" ry="42" fill="#7aa65a" opacity="0.28"/>
+                                <g opacity="0.95">
+                                    <circle cx="56" cy="58" r="18" fill="url(#roseRed)"/>
+                                    <circle cx="78" cy="46" r="20" fill="url(#roseRed)"/>
+                                    <circle cx="102" cy="42" r="22" fill="url(#roseRed)"/>
+                                    <circle cx="126" cy="48" r="20" fill="url(#roseRed)"/>
+                                    <circle cx="148" cy="60" r="18" fill="url(#roseRed)"/>
+                                    <circle cx="68" cy="74" r="18" fill="url(#roseRed)"/>
+                                    <circle cx="94" cy="70" r="20" fill="url(#roseRed)"/>
+                                    <circle cx="120" cy="72" r="19" fill="url(#roseRed)"/>
+                                    <circle cx="144" cy="82" r="17" fill="url(#roseRed)"/>
+                                </g>
+                                <g fill="none" stroke="rgba(255,205,214,0.34)" stroke-width="2">
+                                    <path d="M49 57c7-9 15-10 22-5"/>
+                                    <path d="M74 44c8-10 17-10 24-4"/>
+                                    <path d="M100 40c9-10 18-10 25-3"/>
+                                    <path d="M118 70c8-9 16-10 22-4"/>
+                                </g>
+                                <g fill="#fffdf7">
+                                    <circle cx="42" cy="90" r="3"/><circle cx="47" cy="96" r="3"/><circle cx="37" cy="98" r="3"/>
+                                    <circle cx="159" cy="98" r="3"/><circle cx="165" cy="102" r="3"/><circle cx="154" cy="106" r="3"/>
+                                </g>
+                                <path d="M30 88L170 88L126 180L74 180Z" fill="url(#wrapBack)"/>
+                                <path d="M46 100L154 100L118 182L82 182Z" fill="url(#wrapFront)"/>
+                                <path d="M92 178h16v26H92z" fill="#efd6bb"/>
+                                <path d="M82 182h36l-6 22H88z" fill="#f7e7d5"/>
+                                <path d="M70 188h60" stroke="rgba(255,255,255,0.35)" stroke-width="3"/>
+                                <g>
+                                    <ellipse cx="100" cy="194" rx="14" ry="10" fill="#db254f"/>
+                                    <ellipse cx="86" cy="190" rx="12" ry="11" fill="#f04b67"/>
+                                    <ellipse cx="114" cy="190" rx="12" ry="11" fill="#f04b67"/>
+                                    <path d="M92 196l-10 20" stroke="#d5314f" stroke-width="6" stroke-linecap="round"/>
+                                    <path d="M108 196l10 20" stroke="#d5314f" stroke-width="6" stroke-linecap="round"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="character character--girl">
+                            <svg class="character__art character__art--girl" viewBox="0 0 180 260" aria-hidden="true">
+                                <g class="art-shadow">
+                                    <ellipse cx="90" cy="232" rx="36" ry="9" fill="rgba(80,40,50,0.12)"/>
+                                </g>
+                                <g class="art-arm art-arm--left">
+                                    <path d="M58 140c14 4 25 13 34 24" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                    <path d="M84 159l9-4" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M85 166l9 4" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-body">
+                                    <path d="M67 132h44c16 0 28 12 28 28v36H39v-36c0-16 12-28 28-28z" fill="#ffffff"/>
+                                    <path d="M58 158h62v50c0 18-17 31-31 31s-31-13-31-31z" fill="#d83232"/>
+                                    <g fill="#fff8f5">
+                                        <circle cx="66" cy="170" r="4"/><circle cx="84" cy="176" r="4"/><circle cx="102" cy="170" r="4"/><circle cx="118" cy="178" r="4"/>
+                                        <circle cx="76" cy="194" r="4"/><circle cx="96" cy="190" r="4"/><circle cx="114" cy="196" r="4"/>
+                                        <circle cx="68" cy="214" r="4"/><circle cx="88" cy="218" r="4"/><circle cx="108" cy="214" r="4"/>
+                                    </g>
+                                </g>
+                                <g class="art-arm art-arm--right">
+                                    <path d="M118 141c11 2 21 10 28 19" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                    <path d="M139 156l8-3" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M140 162l8 3" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-head">
+                                    <path class="art-hair" d="M48 88c4-28 28-48 56-48 26 0 50 15 57 39 5 16 2 34-8 48-8-11-16-19-26-25-3 17-8 33-16 47-8-7-12-18-15-28-4 12-10 22-18 30-14-13-22-34-24-55-4-2-5-5-6-8z" fill="#6a382f"/>
+                                    <path d="M129 70c8 10 13 22 14 36" fill="none" stroke="#8e4e44" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+                                    <path d="M122 66l9 12" fill="none" stroke="#6a382f" stroke-width="6" stroke-linecap="round"/>
+                                    <path d="M130 58c5 4 8 10 9 16" fill="none" stroke="#6a382f" stroke-width="6" stroke-linecap="round"/>
+                                    <path class="art-face" d="M63 80c6-20 22-33 42-33 24 0 44 19 44 43 0 24-19 43-43 45-25 2-47-16-49-41-1-5 1-9 6-14z" fill="#ffe7dc"/>
+                                    <ellipse class="art-eye art-eye--left" cx="81" cy="98" rx="5.8" ry="7.6" fill="#4e3c35"/>
+                                    <ellipse class="art-eye art-eye--right" cx="111" cy="97" rx="5.8" ry="7.6" fill="#4e3c35"/>
+                                    <ellipse cx="80" cy="95" rx="2.1" ry="2.3" fill="#ffffff"/>
+                                    <ellipse cx="110" cy="94.5" rx="2.1" ry="2.3" fill="#ffffff"/>
+                                    <ellipse class="art-blush art-blush--left" cx="75" cy="111" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <ellipse class="art-blush art-blush--right" cx="118" cy="111" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <path class="art-mouth" d="M91 116c5 5 11 5 16 0" fill="none" stroke="#7d5862" stroke-width="2.6" stroke-linecap="round"/>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <div class="story-couple__heart">&#10084;</div>
+                    </div>
+                </div>
+            </div>
+            <div class="proposal-copy is-hidden" id="proposalCopy">
+                <p class="teddy-reaction" id="teddyReaction">From the left he came with a red rose bouquet, and from the right she walked in with a shy smile.</p>
+
+                <p class="eyebrow">A little question from my heart to yours</p>
+                <h1 id="mainQuestion">Will you be my girlfriend?</h1>
+                <p class="subtext">
+                    He walked closer, held out the flower bouquet, and gathered all his courage to ask for your love.
+                </p>
+
+                <!-- Buttons stay inside a fixed action area so the No button can jump around -->
+                <div class="button-zone" id="buttonZone">
+                    <button class="btn btn--yes" id="yesBtn" type="button">Yes</button>
+                    <button class="btn btn--no" id="noBtn" type="button">No</button>
+                </div>
+
+                <p class="helper-text" id="helperText">He is waiting softly for your answer.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Celebration layer shown after clicking Yes -->
+    <section class="celebration hidden" id="celebrationScreen" aria-live="polite">
+        <div class="celebration__glow"></div>
+        <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+        <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+
+        <div class="celebration__content">
+            <div class="hero-illustration hero-illustration--celebration" aria-hidden="true">
+                <div class="bear-scene bear-scene--celebration">
+                    <div class="bear-glow"></div>
+                    <div class="bear-spark bear-spark--one"></div>
+                    <div class="bear-spark bear-spark--two"></div>
+                    <div class="bear-spark bear-spark--three"></div>
+
+                    <div class="story-couple story-couple--celebrate teddy--celebrate teddy--showcase">
+                        <div class="character character--boy">
+                            <svg class="character__art character__art--boy" viewBox="0 0 180 260" aria-hidden="true">
+                                <g class="art-shadow">
+                                    <ellipse cx="90" cy="232" rx="38" ry="9" fill="rgba(80,40,50,0.12)"/>
+                                </g>
+                                <g class="art-arm art-arm--left">
+                                    <path d="M63 136c-10 10-14 24-12 38" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-body">
+                                    <path d="M67 132h40c16 0 28 12 28 28v38H39v-38c0-16 12-28 28-28z" fill="#ffffff"/>
+                                    <path d="M78 131h18v66H78z" fill="#dbe9fb"/>
+                                    <path d="M66 157h14v41H66z" fill="#dbe9fb"/>
+                                    <path d="M102 157h14v41h-14z" fill="#dbe9fb"/>
+                                </g>
+                                <g class="art-arm art-arm--right">
+                                    <path d="M120 140c16 3 30 13 39 24" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                    <path d="M150 161l11-4" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M148 167l10 3" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-leg">
+                                    <path d="M72 198h18v42c0 8-6 15-14 15h-4c-6 0-10-6-8-12z" fill="#cfe0f4"/>
+                                    <path d="M92 198h18l8 42c1 8-5 15-13 15h-4c-8 0-14-7-14-15z" fill="#cfe0f4"/>
+                                    <path d="M59 248h29c5 0 10 4 10 9H64c-7 0-9-4-5-9z" fill="#3e322b"/>
+                                    <path d="M94 248h30c5 0 10 4 10 9H99c-7 0-9-4-5-9z" fill="#3e322b"/>
+                                </g>
+                                <g class="art-head">
+                                    <path class="art-hair" d="M44 84c3-26 24-46 50-46 23 0 45 12 53 31 4 10 4 22-1 33-3-9-10-18-19-24-2 12-8 21-18 28-11-9-24-15-41-15-6 7-14 12-24 13 0-7-1-14 0-20z" fill="#ae6b24"/>
+                                    <path d="M62 55c8-14 22-21 38-21 18 0 35 9 44 22" fill="none" stroke="#c8873f" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+                                    <path class="art-face" d="M56 86c5-22 23-36 44-36 25 0 45 19 45 43 0 25-21 45-46 45-25 0-45-18-45-41 0-4 1-7 2-11z" fill="#ffe9dc"/>
+                                    <path class="art-eye art-eye--left" d="M76 92c5 6 12 6 17 0" fill="none" stroke="#3a3336" stroke-width="3.4" stroke-linecap="round"/>
+                                    <ellipse class="art-eye art-eye--right" cx="114" cy="95" rx="5.8" ry="7.6" fill="#26796b"/>
+                                    <ellipse cx="113" cy="92.5" rx="2.1" ry="2.4" fill="#ffffff"/>
+                                    <ellipse class="art-blush art-blush--left" cx="73" cy="110" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <ellipse class="art-blush art-blush--right" cx="118" cy="111" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <path class="art-mouth" d="M91 114c4 4 11 4 15 0" fill="none" stroke="#7d5862" stroke-width="2.6" stroke-linecap="round"/>
+                                </g>
+                            </svg>
+                            <span class="character__ring character__ring--male"></span>
+                        </div>
+
+                        <div class="character character--girl">
+                            <svg class="character__art character__art--girl" viewBox="0 0 180 260" aria-hidden="true">
+                                <g class="art-shadow">
+                                    <ellipse cx="90" cy="232" rx="36" ry="9" fill="rgba(80,40,50,0.12)"/>
+                                </g>
+                                <g class="art-arm art-arm--left">
+                                    <path d="M58 140c14 4 25 13 34 24" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                    <path d="M84 159l9-4" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M85 166l9 4" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-body">
+                                    <path d="M67 132h44c16 0 28 12 28 28v36H39v-36c0-16 12-28 28-28z" fill="#ffffff"/>
+                                    <path d="M58 158h62v50c0 18-17 31-31 31s-31-13-31-31z" fill="#d83232"/>
+                                    <g fill="#fff8f5">
+                                        <circle cx="66" cy="170" r="4"/><circle cx="84" cy="176" r="4"/><circle cx="102" cy="170" r="4"/><circle cx="118" cy="178" r="4"/>
+                                        <circle cx="76" cy="194" r="4"/><circle cx="96" cy="190" r="4"/><circle cx="114" cy="196" r="4"/>
+                                        <circle cx="68" cy="214" r="4"/><circle cx="88" cy="218" r="4"/><circle cx="108" cy="214" r="4"/>
+                                    </g>
+                                </g>
+                                <g class="art-arm art-arm--right">
+                                    <path d="M118 141c11 2 21 10 28 19" fill="none" stroke="#f9dece" stroke-width="13" stroke-linecap="round"/>
+                                    <path d="M139 156l8-3" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                    <path d="M140 162l8 3" fill="none" stroke="#f9dece" stroke-width="8" stroke-linecap="round"/>
+                                </g>
+                                <g class="art-head">
+                                    <path class="art-hair" d="M48 88c4-28 28-48 56-48 26 0 50 15 57 39 5 16 2 34-8 48-8-11-16-19-26-25-3 17-8 33-16 47-8-7-12-18-15-28-4 12-10 22-18 30-14-13-22-34-24-55-4-2-5-5-6-8z" fill="#6a382f"/>
+                                    <path d="M129 70c8 10 13 22 14 36" fill="none" stroke="#8e4e44" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+                                    <path d="M122 66l9 12" fill="none" stroke="#6a382f" stroke-width="6" stroke-linecap="round"/>
+                                    <path d="M130 58c5 4 8 10 9 16" fill="none" stroke="#6a382f" stroke-width="6" stroke-linecap="round"/>
+                                    <path class="art-face" d="M63 80c6-20 22-33 42-33 24 0 44 19 44 43 0 24-19 43-43 45-25 2-47-16-49-41-1-5 1-9 6-14z" fill="#ffe7dc"/>
+                                    <ellipse class="art-eye art-eye--left" cx="81" cy="98" rx="5.8" ry="7.6" fill="#4e3c35"/>
+                                    <ellipse class="art-eye art-eye--right" cx="111" cy="97" rx="5.8" ry="7.6" fill="#4e3c35"/>
+                                    <ellipse cx="80" cy="95" rx="2.1" ry="2.3" fill="#ffffff"/>
+                                    <ellipse cx="110" cy="94.5" rx="2.1" ry="2.3" fill="#ffffff"/>
+                                    <ellipse class="art-blush art-blush--left" cx="75" cy="111" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <ellipse class="art-blush art-blush--right" cx="118" cy="111" rx="8" ry="5" fill="rgba(239,167,156,0.52)"/>
+                                    <path class="art-mouth" d="M91 116c5 5 11 5 16 0" fill="none" stroke="#7d5862" stroke-width="2.6" stroke-linecap="round"/>
+                                </g>
+                            </svg>
+                            <span class="character__ring character__ring--female"></span>
+                        </div>
+
+                        <div class="story-couple__kiss" aria-hidden="true">&#10084;</div>
+                        <div class="story-couple__heart story-couple__heart--big">&#10084;</div>
+                    </div>
+                </div>
+            </div>
+            <h2>You said Yes!</h2>
+            <p class="celebration__message">
+                Yay! You made me the happiest person alive &#10084;&#65039;
+            </p>
+            <p class="celebration__promise">
+                I promise to love you, care for you, and stay with you forever.
+            </p>
+            <button class="btn btn--restart" id="restartBtn" type="button">Replay the Magic</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
